@@ -1,0 +1,6 @@
+{
+  "name": "The Agent Trio — AI Event Planner",
+  "description": "Three Minds. One Perfect Event. A collaborative multi-agent AI event planner powered by Mastermind, Workhorse, and Devil's Advocate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
